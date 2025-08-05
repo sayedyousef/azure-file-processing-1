@@ -1,4 +1,10 @@
 Office365-REST-Python-Client==2.5.0
 typing-extensions>=4.0.0
-
-
+requests 
+office365
+azure-identity
+azure-storage-blob
+msal
+azure-functions
+mammoth
+PyPDF2  # Only if you need PDF support
